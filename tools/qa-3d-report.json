@@ -1,0 +1,1849 @@
+{
+ "url": "http://127.0.0.1:4173/",
+ "checks": [
+  {
+   "check": "static server responds 200",
+   "ok": true,
+   "detail": 200
+  },
+  {
+   "check": "html has js + stage-ready",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "check": "stage API present with 7 pieces",
+   "ok": true,
+   "detail": 7
+  },
+  {
+   "check": "every piece measured for anchoring",
+   "ok": true,
+   "detail": [
+    160,
+    504,
+    160,
+    472,
+    176,
+    152,
+    144
+   ]
+  },
+  {
+   "check": "canvas matches 1440x900 viewport",
+   "ok": true,
+   "detail": {
+    "w": 1440,
+    "h": 900,
+    "cw": 1440,
+    "ch": 900
+   }
+  },
+  {
+   "check": "WebGL context is live",
+   "ok": true,
+   "detail": {
+    "webgl2": true,
+    "dpr": 1
+   }
+  },
+  {
+   "check": "poster is present at 1440x900",
+   "ok": true,
+   "detail": {
+    "complete": true,
+    "w": 1440,
+    "h": 900
+   }
+  },
+  {
+   "check": "all four self-hosted fonts are ready",
+   "ok": true,
+   "detail": {
+    "bricolage": true,
+    "archivo": true,
+    "caveat": true,
+    "fraunces": true,
+    "loaded": "loaded"
+   }
+  },
+  {
+   "check": "stage canvas faded in over the poster",
+   "ok": true,
+   "detail": {
+    "canvas": "1",
+    "poster": "1"
+   }
+  },
+  {
+   "check": "desktop: stage item visible (hello)",
+   "ok": true,
+   "detail": {
+    "scale": 0.762
+   }
+  },
+  {
+   "check": "desktop: projected footprint is non-trivial (hello)",
+   "ok": true,
+   "detail": {
+    "bbox": [
+     551,
+     281
+    ]
+   }
+  },
+  {
+   "check": "desktop: footprint sits inside the drop zone (hello)",
+   "ok": true,
+   "detail": {
+    "bbox": [
+     839,
+     323,
+     1390,
+     603
+    ],
+    "rect": [
+     850,
+     294,
+     1380,
+     674
+    ]
+   }
+  },
+  {
+   "check": "desktop: footprint clears the drag hint (hello)",
+   "ok": true,
+   "detail": {
+    "bboxBottom": 603,
+    "zoneBottom": 636
+   }
+  },
+  {
+   "check": "desktop: stage item visible (matcha)",
+   "ok": true,
+   "detail": {
+    "scale": 0.96
+   }
+  },
+  {
+   "check": "desktop: projected footprint is non-trivial (matcha)",
+   "ok": true,
+   "detail": {
+    "bbox": [
+     598,
+     335
+    ]
+   }
+  },
+  {
+   "check": "desktop: footprint sits inside the drop zone (matcha)",
+   "ok": true,
+   "detail": {
+    "bbox": [
+     816,
+     295,
+     1414,
+     630
+    ],
+    "rect": [
+     850,
+     294,
+     1380,
+     674
+    ]
+   }
+  },
+  {
+   "check": "desktop: footprint clears the drag hint (matcha)",
+   "ok": true,
+   "detail": {
+    "bboxBottom": 630,
+    "zoneBottom": 636
+   }
+  },
+  {
+   "check": "desktop: scrollspy marks matcha",
+   "ok": true,
+   "detail": [
+    "matcha"
+   ]
+  },
+  {
+   "check": "desktop: stage item visible (menu)",
+   "ok": true,
+   "detail": {
+    "scale": 0.831
+   }
+  },
+  {
+   "check": "desktop: projected footprint is non-trivial (menu)",
+   "ok": true,
+   "detail": {
+    "bbox": [
+     430,
+     307
+    ]
+   }
+  },
+  {
+   "check": "desktop: footprint sits inside the drop zone (menu)",
+   "ok": true,
+   "detail": {
+    "bbox": [
+     900,
+     309,
+     1330,
+     616
+    ],
+    "rect": [
+     850,
+     294,
+     1380,
+     674
+    ]
+   }
+  },
+  {
+   "check": "desktop: footprint clears the drag hint (menu)",
+   "ok": true,
+   "detail": {
+    "bboxBottom": 616,
+    "zoneBottom": 636
+   }
+  },
+  {
+   "check": "desktop: scrollspy marks menu",
+   "ok": true,
+   "detail": [
+    "menu"
+   ]
+  },
+  {
+   "check": "desktop: stage item visible (story)",
+   "ok": true,
+   "detail": {
+    "scale": 0.675
+   }
+  },
+  {
+   "check": "desktop: projected footprint is non-trivial (story)",
+   "ok": true,
+   "detail": {
+    "bbox": [
+     435,
+     330
+    ]
+   }
+  },
+  {
+   "check": "desktop: footprint sits inside the drop zone (story)",
+   "ok": true,
+   "detail": {
+    "bbox": [
+     108,
+     298,
+     543,
+     627
+    ],
+    "rect": [
+     60,
+     294,
+     590,
+     674
+    ]
+   }
+  },
+  {
+   "check": "desktop: footprint clears the drag hint (story)",
+   "ok": true,
+   "detail": {
+    "bboxBottom": 627,
+    "zoneBottom": 636
+   }
+  },
+  {
+   "check": "desktop: scrollspy marks story",
+   "ok": true,
+   "detail": [
+    "story"
+   ]
+  },
+  {
+   "check": "desktop: stage item visible (houses)",
+   "ok": true,
+   "detail": {
+    "scale": 0.727
+   }
+  },
+  {
+   "check": "desktop: projected footprint is non-trivial (houses)",
+   "ok": true,
+   "detail": {
+    "bbox": [
+     438,
+     158
+    ]
+   }
+  },
+  {
+   "check": "desktop: footprint sits inside the drop zone (houses)",
+   "ok": true,
+   "detail": {
+    "bbox": [
+     954,
+     374,
+     1391,
+     533
+    ],
+    "rect": [
+     962,
+     294,
+     1380,
+     674
+    ]
+   }
+  },
+  {
+   "check": "desktop: footprint clears the drag hint (houses)",
+   "ok": true,
+   "detail": {
+    "bboxBottom": 533,
+    "zoneBottom": 636
+   }
+  },
+  {
+   "check": "desktop: scrollspy marks houses",
+   "ok": true,
+   "detail": [
+    "houses"
+   ]
+  },
+  {
+   "check": "desktop: stage item visible (press)",
+   "ok": true,
+   "detail": {
+    "scale": 0.954
+   }
+  },
+  {
+   "check": "desktop: projected footprint is non-trivial (press)",
+   "ok": true,
+   "detail": {
+    "bbox": [
+     552,
+     178
+    ]
+   }
+  },
+  {
+   "check": "desktop: footprint sits inside the drop zone (press)",
+   "ok": true,
+   "detail": {
+    "bbox": [
+     49,
+     374,
+     601,
+     552
+    ],
+    "rect": [
+     60,
+     294,
+     590,
+     674
+    ]
+   }
+  },
+  {
+   "check": "desktop: footprint clears the drag hint (press)",
+   "ok": true,
+   "detail": {
+    "bboxBottom": 552,
+    "zoneBottom": 636
+   }
+  },
+  {
+   "check": "desktop: scrollspy marks press",
+   "ok": true,
+   "detail": [
+    "press"
+   ]
+  },
+  {
+   "check": "desktop: stage item visible (visit)",
+   "ok": true,
+   "detail": {
+    "scale": 0.9
+   }
+  },
+  {
+   "check": "desktop: projected footprint is non-trivial (visit)",
+   "ok": true,
+   "detail": {
+    "bbox": [
+     554,
+     233
+    ]
+   }
+  },
+  {
+   "check": "desktop: footprint sits inside the drop zone (visit)",
+   "ok": true,
+   "detail": {
+    "bbox": [
+     838,
+     346,
+     1392,
+     579
+    ],
+    "rect": [
+     850,
+     294,
+     1380,
+     674
+    ]
+   }
+  },
+  {
+   "check": "desktop: footprint clears the drag hint (visit)",
+   "ok": true,
+   "detail": {
+    "bboxBottom": 579,
+    "zoneBottom": 636
+   }
+  },
+  {
+   "check": "desktop: scrollspy marks visit",
+   "ok": true,
+   "detail": [
+    "visit"
+   ]
+  },
+  {
+   "check": "drag starts on pointerdown",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "check": "horizontal drag turns the cup",
+   "ok": true,
+   "detail": {
+    "spin": 1.625,
+    "rot": 1.655
+   }
+  },
+  {
+   "check": "vertical drag tilts and lifts the cup",
+   "ok": true,
+   "detail": {
+    "tilt": 0.128,
+    "y": 0.164
+   }
+  },
+  {
+   "check": "drag class stays during move",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "check": "drag class clears on pointerup",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "check": "inertia carries the spin after release",
+   "ok": true,
+   "detail": {
+    "release": 1.625,
+    "coast": 2.391
+   }
+  },
+  {
+   "check": "tilt settles back and the piece returns to the table",
+   "ok": true,
+   "detail": {
+    "tilt": 0.0082,
+    "y": 0.0142
+   }
+  },
+  {
+   "check": "menu starts with all 24 items",
+   "ok": true,
+   "detail": {
+    "visible": 24,
+    "count": "Showing all 24 items",
+    "pressed": [
+     "all"
+    ]
+   }
+  },
+  {
+   "check": "menu filter coffee shows 7",
+   "ok": true,
+   "detail": {
+    "visible": 7,
+    "count": "Showing 7 of 24 — Coffee",
+    "pressed": [
+     "coffee"
+    ]
+   }
+  },
+  {
+   "check": "menu filter matcha shows 10",
+   "ok": true,
+   "detail": {
+    "visible": 10,
+    "count": "Showing 10 of 24 — Matcha & hojicha",
+    "pressed": [
+     "matcha"
+    ]
+   }
+  },
+  {
+   "check": "menu filter kitchen shows 2",
+   "ok": true,
+   "detail": {
+    "visible": 2,
+    "count": "Showing 2 of 24 — Kitchen",
+    "pressed": [
+     "kitchen"
+    ]
+   }
+  },
+  {
+   "check": "menu filter bakery shows 3",
+   "ok": true,
+   "detail": {
+    "visible": 3,
+    "count": "Showing 3 of 24 — Bakery",
+    "pressed": [
+     "bakery"
+    ]
+   }
+  },
+  {
+   "check": "menu filter All restores 24",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "check": "hero jump link lands the section below the header",
+   "ok": true,
+   "detail": {
+    "hash": "#matcha",
+    "top": 90.375,
+    "pad": 90,
+    "nav": [
+     "matcha"
+    ]
+   }
+  },
+  {
+   "check": "scrollspy follows the jump to matcha",
+   "ok": true,
+   "detail": [
+    "matcha"
+   ]
+  },
+  {
+   "check": "skip link targets main",
+   "ok": true,
+   "detail": "#main"
+  },
+  {
+   "check": "h1 copy is intact",
+   "ok": true,
+   "detail": "Groundfresh since2018."
+  },
+  {
+   "check": "24 menu items with verified names/prices",
+   "ok": true,
+   "detail": {
+    "items": 24,
+    "prices": true
+   }
+  },
+  {
+   "check": "contact links are call / Instagram / Facebook / directions",
+   "ok": true,
+   "detail": {
+    "mailto": 0,
+    "forms": 0
+   }
+  },
+  {
+   "check": "concept + 3D + photo disclosure present",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "check": "press quotes are the verified ones",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "check": "sister-house facts present",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "check": "all _blank links carry rel=noopener",
+   "ok": true,
+   "detail": 14
+  },
+  {
+   "check": "map iframe has title and embed src",
+   "ok": true,
+   "detail": {
+    "title": "Google Map showing Grind at Access Towers 2, Dawson Street, Colombo 02",
+    "src": "https://www.google.com/maps?q=Grind%2C%20Access%20Towers%202%2C%20Dawson%20Street%2C%20Colombo%2002&output=embed",
+    "loading": "lazy"
+   }
+  },
+  {
+   "check": "every <img> decodes",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "check": "page title is set",
+   "ok": true,
+   "detail": "Grind — Speciality coffee bar & eatery · Colombo 02 | The Daily Grind"
+  },
+  {
+   "check": "Google Maps embed frame attached",
+   "ok": true,
+   "detail": [
+    "https://www.google.com/maps/embed?origin=mfe&pb=!1m2!2m1!1sGrind,+Access+Towers+2,+Dawson+Street,+Colombo+02"
+   ]
+  },
+  {
+   "check": "midnight: all three houses closed, night light",
+   "ok": true,
+   "detail": {
+    "clock": "00:30",
+    "night": 1,
+    "open": {
+     "grind": false,
+     "seed": false,
+     "radicle": false
+    },
+    "bar": "Closed — opens 7:00",
+    "pill": "Closed",
+    "houses": [
+     "Closed · opens 7:00",
+     "Closed · opens 7:00",
+     "Closed · opens 7:00",
+     "Closed · opens 7:00"
+    ],
+    "bg": "#261f1a"
+   }
+  },
+  {
+   "check": "midnight: status text says closed",
+   "ok": true,
+   "detail": {
+    "clock": "00:30",
+    "night": 1,
+    "open": {
+     "grind": false,
+     "seed": false,
+     "radicle": false
+    },
+    "bar": "Closed — opens 7:00",
+    "pill": "Closed",
+    "houses": [
+     "Closed · opens 7:00",
+     "Closed · opens 7:00",
+     "Closed · opens 7:00",
+     "Closed · opens 7:00"
+    ],
+    "bg": "#261f1a"
+   }
+  },
+  {
+   "check": "19:30: only Grind open, dusk light",
+   "ok": true,
+   "detail": {
+    "clock": "19:30",
+    "night": 0.84,
+    "open": {
+     "grind": true,
+     "seed": false,
+     "radicle": false
+    },
+    "bar": "Open now — until 22:00",
+    "pill": "Open now",
+    "houses": [
+     "Open now · until 22:00",
+     "Closed · opens 7:00",
+     "Closed · opens 7:00",
+     "Open now · until 22:00"
+    ],
+    "bg": "#6a5042"
+   }
+  },
+  {
+   "check": "19:30: house statuses match the hours",
+   "ok": true,
+   "detail": [
+    "Open now · until 22:00",
+    "Closed · opens 7:00",
+    "Closed · opens 7:00",
+    "Open now · until 22:00"
+   ]
+  },
+  {
+   "check": "reduced motion is detected by CSS + stage",
+   "ok": true,
+   "detail": {
+    "media": true,
+    "state": true,
+    "scroll": "auto"
+   }
+  },
+  {
+   "check": "camera stops breathing under reduced motion",
+   "ok": true,
+   "detail": {
+    "a": [
+     0,
+     6.4,
+     9.8
+    ],
+    "b": [
+     0,
+     6.4,
+     9.8
+    ]
+   }
+  },
+  {
+   "check": "CSS animations are switched off under reduced motion",
+   "ok": true,
+   "detail": "none"
+  },
+  {
+   "check": "reduced motion drag still turns, without inertia",
+   "ok": true,
+   "detail": {
+    "spin": 0.6,
+    "after": 0.6,
+    "vel": 0
+   }
+  },
+  {
+   "check": "mobile: stage item visible (hello)",
+   "ok": true,
+   "detail": {
+    "scale": 0.81
+   }
+  },
+  {
+   "check": "mobile: projected footprint is non-trivial (hello)",
+   "ok": true,
+   "detail": {
+    "bbox": [
+     333,
+     160
+    ]
+   }
+  },
+  {
+   "check": "mobile: footprint sits inside the drop zone (hello)",
+   "ok": true,
+   "detail": {
+    "bbox": [
+     28,
+     168,
+     362,
+     329
+    ],
+    "rect": [
+     20,
+     100,
+     370,
+     438
+    ]
+   }
+  },
+  {
+   "check": "mobile: footprint clears the drag hint (hello)",
+   "ok": true,
+   "detail": {
+    "bboxBottom": 329,
+    "zoneBottom": 402
+   }
+  },
+  {
+   "check": "mobile: stage item visible (matcha)",
+   "ok": true,
+   "detail": {
+    "scale": 0.991
+   }
+  },
+  {
+   "check": "mobile: projected footprint is non-trivial (matcha)",
+   "ok": true,
+   "detail": {
+    "bbox": [
+     360,
+     200
+    ]
+   }
+  },
+  {
+   "check": "mobile: footprint sits inside the drop zone (matcha)",
+   "ok": true,
+   "detail": {
+    "bbox": [
+     15,
+     150,
+     375,
+     350
+    ],
+    "rect": [
+     20,
+     102,
+     370,
+     439
+    ]
+   }
+  },
+  {
+   "check": "mobile: footprint clears the drag hint (matcha)",
+   "ok": true,
+   "detail": {
+    "bboxBottom": 350,
+    "zoneBottom": 403
+   }
+  },
+  {
+   "check": "mobile: scrollspy marks matcha",
+   "ok": true,
+   "detail": [
+    "matcha"
+   ]
+  },
+  {
+   "check": "mobile: stage item visible (menu)",
+   "ok": true,
+   "detail": {
+    "scale": 1
+   }
+  },
+  {
+   "check": "mobile: projected footprint is non-trivial (menu)",
+   "ok": true,
+   "detail": {
+    "bbox": [
+     279,
+     186
+    ]
+   }
+  },
+  {
+   "check": "mobile: footprint sits inside the drop zone (menu)",
+   "ok": true,
+   "detail": {
+    "bbox": [
+     56,
+     157,
+     334,
+     344
+    ],
+    "rect": [
+     20,
+     102,
+     370,
+     440
+    ]
+   }
+  },
+  {
+   "check": "mobile: footprint clears the drag hint (menu)",
+   "ok": true,
+   "detail": {
+    "bboxBottom": 344,
+    "zoneBottom": 404
+   }
+  },
+  {
+   "check": "mobile: scrollspy marks menu",
+   "ok": true,
+   "detail": [
+    "menu"
+   ]
+  },
+  {
+   "check": "mobile: stage item visible (story)",
+   "ok": true,
+   "detail": {
+    "scale": 0.965
+   }
+  },
+  {
+   "check": "mobile: projected footprint is non-trivial (story)",
+   "ok": true,
+   "detail": {
+    "bbox": [
+     354,
+     270
+    ]
+   }
+  },
+  {
+   "check": "mobile: footprint sits inside the drop zone (story)",
+   "ok": true,
+   "detail": {
+    "bbox": [
+     18,
+     116,
+     372,
+     386
+    ],
+    "rect": [
+     20,
+     102,
+     370,
+     440
+    ]
+   }
+  },
+  {
+   "check": "mobile: footprint clears the drag hint (story)",
+   "ok": true,
+   "detail": {
+    "bboxBottom": 386,
+    "zoneBottom": 404
+   }
+  },
+  {
+   "check": "mobile: scrollspy marks story",
+   "ok": true,
+   "detail": [
+    "story"
+   ]
+  },
+  {
+   "check": "mobile: stage item visible (houses)",
+   "ok": true,
+   "detail": {
+    "scale": 0.966
+   }
+  },
+  {
+   "check": "mobile: projected footprint is non-trivial (houses)",
+   "ok": true,
+   "detail": {
+    "bbox": [
+     339,
+     117
+    ]
+   }
+  },
+  {
+   "check": "mobile: footprint sits inside the drop zone (houses)",
+   "ok": true,
+   "detail": {
+    "bbox": [
+     26,
+     191,
+     364,
+     308
+    ],
+    "rect": [
+     20,
+     102,
+     370,
+     439
+    ]
+   }
+  },
+  {
+   "check": "mobile: footprint clears the drag hint (houses)",
+   "ok": true,
+   "detail": {
+    "bboxBottom": 308,
+    "zoneBottom": 403
+   }
+  },
+  {
+   "check": "mobile: scrollspy marks houses",
+   "ok": true,
+   "detail": [
+    "houses"
+   ]
+  },
+  {
+   "check": "mobile: stage item visible (press)",
+   "ok": true,
+   "detail": {
+    "scale": 1
+   }
+  },
+  {
+   "check": "mobile: projected footprint is non-trivial (press)",
+   "ok": true,
+   "detail": {
+    "bbox": [
+     327,
+     88
+    ]
+   }
+  },
+  {
+   "check": "mobile: footprint sits inside the drop zone (press)",
+   "ok": true,
+   "detail": {
+    "bbox": [
+     31,
+     206,
+     359,
+     294
+    ],
+    "rect": [
+     20,
+     102,
+     370,
+     439
+    ]
+   }
+  },
+  {
+   "check": "mobile: footprint clears the drag hint (press)",
+   "ok": true,
+   "detail": {
+    "bboxBottom": 294,
+    "zoneBottom": 403
+   }
+  },
+  {
+   "check": "mobile: scrollspy marks press",
+   "ok": true,
+   "detail": [
+    "press"
+   ]
+  },
+  {
+   "check": "mobile: stage item visible (visit)",
+   "ok": true,
+   "detail": {
+    "scale": 0.919
+   }
+  },
+  {
+   "check": "mobile: projected footprint is non-trivial (visit)",
+   "ok": true,
+   "detail": {
+    "bbox": [
+     331,
+     127
+    ]
+   }
+  },
+  {
+   "check": "mobile: footprint sits inside the drop zone (visit)",
+   "ok": true,
+   "detail": {
+    "bbox": [
+     30,
+     187,
+     360,
+     314
+    ],
+    "rect": [
+     20,
+     102,
+     370,
+     439
+    ]
+   }
+  },
+  {
+   "check": "mobile: footprint clears the drag hint (visit)",
+   "ok": true,
+   "detail": {
+    "bboxBottom": 314,
+    "zoneBottom": 403
+   }
+  },
+  {
+   "check": "mobile: scrollspy marks visit",
+   "ok": true,
+   "detail": [
+    "visit"
+   ]
+  },
+  {
+   "check": "mobile 390 has no horizontal overflow",
+   "ok": true,
+   "detail": {
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "bad": []
+   }
+  },
+  {
+   "check": "mobile nav opens and focuses the close button",
+   "ok": true,
+   "detail": {
+    "hidden": false,
+    "open": true,
+    "expanded": "true",
+    "focus": "nav-close",
+    "html": "js stage-ready nav-open"
+   }
+  },
+  {
+   "check": "mobile nav traps focus in both directions",
+   "ok": true,
+   "detail": {
+    "back": {
+     "tag": "A",
+     "text": "Grind"
+    },
+    "forward": {
+     "id": "nav-close",
+     "tag": "BUTTON"
+    }
+   }
+  },
+  {
+   "check": "Escape closes the nav and restores focus",
+   "ok": true,
+   "detail": {
+    "hidden": true,
+    "expanded": "false",
+    "focus": "nav-toggle"
+   }
+  },
+  {
+   "check": "mobile nav link closes the overlay and lands the section",
+   "ok": true,
+   "detail": {
+    "hidden": true,
+    "top": 89.96875,
+    "pad": 90
+   }
+  },
+  {
+   "check": "no horizontal overflow at 1280px",
+   "ok": true,
+   "detail": {
+    "scrollWidth": 1280,
+    "innerWidth": 1280,
+    "bad": []
+   }
+  },
+  {
+   "check": "no horizontal overflow at 1024px",
+   "ok": true,
+   "detail": {
+    "scrollWidth": 1024,
+    "innerWidth": 1024,
+    "bad": []
+   }
+  },
+  {
+   "check": "no horizontal overflow at 980px",
+   "ok": true,
+   "detail": {
+    "scrollWidth": 980,
+    "innerWidth": 980,
+    "bad": []
+   }
+  },
+  {
+   "check": "no horizontal overflow at 768px",
+   "ok": true,
+   "detail": {
+    "scrollWidth": 768,
+    "innerWidth": 768,
+    "bad": []
+   }
+  },
+  {
+   "check": "no horizontal overflow at 600px",
+   "ok": true,
+   "detail": {
+    "scrollWidth": 600,
+    "innerWidth": 600,
+    "bad": []
+   }
+  },
+  {
+   "check": "no horizontal overflow at 390px",
+   "ok": true,
+   "detail": {
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "bad": []
+   }
+  },
+  {
+   "check": "no horizontal overflow at 320px",
+   "ok": true,
+   "detail": {
+    "scrollWidth": 320,
+    "innerWidth": 320,
+    "bad": []
+   }
+  },
+  {
+   "check": "mobile console has no page errors",
+   "ok": true,
+   "detail": {
+    "pageerrors": [],
+    "errors": []
+   }
+  },
+  {
+   "check": "no-JS: page keeps no-js class and hides the canvas",
+   "ok": true,
+   "detail": {
+    "html": "no-js",
+    "canvasDisplay": "none",
+    "posterOpacity": "1",
+    "posterLoaded": 1440,
+    "grabDisplay": "none",
+    "items": 24,
+    "count": "Showing all 24 items",
+    "h1ok": true,
+    "loadingOpacity": "0"
+   }
+  },
+  {
+   "check": "no-JS: poster shows in place of the stage",
+   "ok": true,
+   "detail": {
+    "html": "no-js",
+    "canvasDisplay": "none",
+    "posterOpacity": "1",
+    "posterLoaded": 1440,
+    "grabDisplay": "none",
+    "items": 24,
+    "count": "Showing all 24 items",
+    "h1ok": true,
+    "loadingOpacity": "0"
+   }
+  },
+  {
+   "check": "no-JS: drag zones hidden and all 24 items visible",
+   "ok": true,
+   "detail": {
+    "html": "no-js",
+    "canvasDisplay": "none",
+    "posterOpacity": "1",
+    "posterLoaded": 1440,
+    "grabDisplay": "none",
+    "items": 24,
+    "count": "Showing all 24 items",
+    "h1ok": true,
+    "loadingOpacity": "0"
+   }
+  },
+  {
+   "check": "no-JS: hero copy remains",
+   "ok": true,
+   "detail": true
+  },
+  {
+   "check": "no-WebGL: html falls back to no-webgl (no stage-ready)",
+   "ok": true,
+   "detail": {
+    "html": "js no-webgl",
+    "ready": false,
+    "canvasDisplay": "none",
+    "posterOpacity": "1",
+    "loadingOpacity": "0",
+    "grabEvents": "none",
+    "h1ok": true
+   }
+  },
+  {
+   "check": "no-WebGL: poster replaces canvas, loading chip hides",
+   "ok": true,
+   "detail": {
+    "html": "js no-webgl",
+    "ready": false,
+    "canvasDisplay": "none",
+    "posterOpacity": "1",
+    "loadingOpacity": "0",
+    "grabEvents": "none",
+    "h1ok": true
+   }
+  },
+  {
+   "check": "no-WebGL: drag zones are inert, copy readable",
+   "ok": true,
+   "detail": {
+    "html": "js no-webgl",
+    "ready": false,
+    "canvasDisplay": "none",
+    "posterOpacity": "1",
+    "loadingOpacity": "0",
+    "grabEvents": "none",
+    "h1ok": true
+   }
+  },
+  {
+   "check": "no-WebGL: no uncaught page errors",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "check": "desktop page made no failing requests",
+   "ok": true,
+   "detail": {
+    "responses": [],
+    "failed": []
+   }
+  },
+  {
+   "check": "desktop console has no errors",
+   "ok": true,
+   "detail": {
+    "errors": [],
+    "pageerrors": []
+   }
+  }
+ ],
+ "anchors_desktop": {
+  "hello": {
+   "idx": 0,
+   "scale": 0.762,
+   "visible": true,
+   "points": 160,
+   "rect": {
+    "l": 849.75,
+    "t": 294,
+    "w": 529.75,
+    "h": 380,
+    "b": 674,
+    "r": 1379.5
+   },
+   "bbox": {
+    "l": 839.4849364537159,
+    "t": 322.7794910234375,
+    "r": 1390.1431527215268,
+    "b": 603.397073165531,
+    "w": 550.6582162678109,
+    "h": 280.61758214209345
+   },
+   "zoneBottom": 636,
+   "navCurrent": [],
+   "canvas": {
+    "w": 1440,
+    "h": 900
+   },
+   "scrollY": 19
+  },
+  "matcha": {
+   "idx": 1,
+   "scale": 0.96,
+   "visible": true,
+   "points": 504,
+   "rect": {
+    "l": 849.75,
+    "t": 294,
+    "w": 529.75,
+    "h": 380,
+    "b": 674,
+    "r": 1379.5
+   },
+   "bbox": {
+    "l": 815.6477505710569,
+    "t": 295.2159099526569,
+    "r": 1413.7861149389882,
+    "b": 629.7812860702304,
+    "w": 598.1383643679313,
+    "h": 334.5653761175735
+   },
+   "zoneBottom": 636,
+   "navCurrent": [
+    "matcha"
+   ],
+   "canvas": {
+    "w": 1440,
+    "h": 900
+   },
+   "scrollY": 872
+  },
+  "menu": {
+   "idx": 2,
+   "scale": 0.831,
+   "visible": true,
+   "points": 160,
+   "rect": {
+    "l": 849.75,
+    "t": 294,
+    "w": 529.75,
+    "h": 380,
+    "b": 674,
+    "r": 1379.5
+   },
+   "bbox": {
+    "l": 899.8570086347041,
+    "t": 309.00123003324063,
+    "r": 1329.6805150141413,
+    "b": 616.2906833305564,
+    "w": 429.82350637943716,
+    "h": 307.28945329731573
+   },
+   "zoneBottom": 636,
+   "navCurrent": [
+    "menu"
+   ],
+   "canvas": {
+    "w": 1440,
+    "h": 900
+   },
+   "scrollY": 2390
+  },
+  "story": {
+   "idx": 3,
+   "scale": 0.675,
+   "visible": true,
+   "points": 472,
+   "rect": {
+    "l": 60.484375,
+    "t": 294,
+    "w": 529.75,
+    "h": 380,
+    "b": 674,
+    "r": 590.234375
+   },
+   "bbox": {
+    "l": 107.9560732980149,
+    "t": 297.55432327394067,
+    "r": 542.7619577809128,
+    "b": 627.4302579470987,
+    "w": 434.8058844828979,
+    "h": 329.875934673158
+   },
+   "zoneBottom": 636,
+   "navCurrent": [
+    "story"
+   ],
+   "canvas": {
+    "w": 1440,
+    "h": 900
+   },
+   "scrollY": 5651
+  },
+  "houses": {
+   "idx": 4,
+   "scale": 0.727,
+   "visible": true,
+   "points": 176,
+   "rect": {
+    "l": 962.5,
+    "t": 294,
+    "w": 417,
+    "h": 380,
+    "b": 674,
+    "r": 1379.5
+   },
+   "bbox": {
+    "l": 953.5126457299693,
+    "t": 374.3112245553068,
+    "r": 1391.3536051794283,
+    "b": 532.7841191063638,
+    "w": 437.840959449459,
+    "h": 158.47289455105704
+   },
+   "zoneBottom": 636,
+   "navCurrent": [
+    "houses"
+   ],
+   "canvas": {
+    "w": 1440,
+    "h": 900
+   },
+   "scrollY": 7748
+  },
+  "press": {
+   "idx": 5,
+   "scale": 0.954,
+   "visible": true,
+   "points": 152,
+   "rect": {
+    "l": 60.484375,
+    "t": 294,
+    "w": 529.75,
+    "h": 380,
+    "b": 674,
+    "r": 590.234375
+   },
+   "bbox": {
+    "l": 49.23456997367634,
+    "t": 373.52477320063696,
+    "r": 601.318444224126,
+    "b": 551.5563587877139,
+    "w": 552.0838742504496,
+    "h": 178.0315855870769
+   },
+   "zoneBottom": 636,
+   "navCurrent": [
+    "press"
+   ],
+   "canvas": {
+    "w": 1440,
+    "h": 900
+   },
+   "scrollY": 8729
+  },
+  "visit": {
+   "idx": 6,
+   "scale": 0.9,
+   "visible": true,
+   "points": 144,
+   "rect": {
+    "l": 849.75,
+    "t": 294,
+    "w": 529.75,
+    "h": 380,
+    "b": 674,
+    "r": 1379.5
+   },
+   "bbox": {
+    "l": 837.5394820700433,
+    "t": 346.18315831443687,
+    "r": 1391.8787489654987,
+    "b": 578.9586265398457,
+    "w": 554.3392668954555,
+    "h": 232.77546822540882
+   },
+   "zoneBottom": 636,
+   "navCurrent": [
+    "visit"
+   ],
+   "canvas": {
+    "w": 1440,
+    "h": 900
+   },
+   "scrollY": 9923
+  }
+ },
+ "time_cases": {
+  "midnight": {
+   "clock": "00:30",
+   "night": 1,
+   "open": {
+    "grind": false,
+    "seed": false,
+    "radicle": false
+   },
+   "bar": "Closed — opens 7:00",
+   "pill": "Closed",
+   "houses": [
+    "Closed · opens 7:00",
+    "Closed · opens 7:00",
+    "Closed · opens 7:00",
+    "Closed · opens 7:00"
+   ],
+   "bg": "#261f1a"
+  },
+  "dusk": {
+   "clock": "19:30",
+   "night": 0.84,
+   "open": {
+    "grind": true,
+    "seed": false,
+    "radicle": false
+   },
+   "bar": "Open now — until 22:00",
+   "pill": "Open now",
+   "houses": [
+    "Open now · until 22:00",
+    "Closed · opens 7:00",
+    "Closed · opens 7:00",
+    "Open now · until 22:00"
+   ],
+   "bg": "#6a5042"
+  }
+ },
+ "anchors_mobile": {
+  "hello": {
+   "idx": 0,
+   "scale": 0.81,
+   "visible": true,
+   "points": 160,
+   "rect": {
+    "l": 20,
+    "t": 100,
+    "w": 350,
+    "h": 337.59375,
+    "b": 437.59375,
+    "r": 370
+   },
+   "bbox": {
+    "l": 28.23678940090803,
+    "t": 168.39413368729882,
+    "r": 361.70621204397133,
+    "b": 328.5516379648093,
+    "w": 333.4694226430633,
+    "h": 160.15750427751047
+   },
+   "zoneBottom": 401.59375,
+   "navCurrent": [],
+   "canvas": {
+    "w": 390,
+    "h": 844
+   },
+   "scrollY": 19
+  },
+  "matcha": {
+   "idx": 1,
+   "scale": 0.991,
+   "visible": true,
+   "points": 504,
+   "rect": {
+    "l": 20,
+    "t": 101.703125,
+    "w": 350,
+    "h": 337.59375,
+    "b": 439.296875,
+    "r": 370
+   },
+   "bbox": {
+    "l": 15.147671626803723,
+    "t": 150.23322954354927,
+    "r": 374.85195607568824,
+    "b": 349.9576155856878,
+    "w": 359.7042844488845,
+    "h": 199.72438604213852
+   },
+   "zoneBottom": 403.296875,
+   "navCurrent": [
+    "matcha"
+   ],
+   "canvas": {
+    "w": 390,
+    "h": 844
+   },
+   "scrollY": 1116
+  },
+  "menu": {
+   "idx": 2,
+   "scale": 1,
+   "visible": true,
+   "points": 160,
+   "rect": {
+    "l": 20,
+    "t": 101.96875,
+    "w": 350,
+    "h": 337.59375,
+    "b": 439.5625,
+    "r": 370
+   },
+   "bbox": {
+    "l": 55.682529285695196,
+    "t": 157.21300166743114,
+    "r": 334.36983034633937,
+    "b": 343.50875462408544,
+    "w": 278.6873010606442,
+    "h": 186.2957529566543
+   },
+   "zoneBottom": 403.5625,
+   "navCurrent": [
+    "menu"
+   ],
+   "canvas": {
+    "w": 390,
+    "h": 844
+   },
+   "scrollY": 3184
+  },
+  "story": {
+   "idx": 3,
+   "scale": 0.965,
+   "visible": true,
+   "points": 472,
+   "rect": {
+    "l": 20,
+    "t": 102.0625,
+    "w": 350,
+    "h": 337.59375,
+    "b": 439.65625,
+    "r": 370
+   },
+   "bbox": {
+    "l": 18.027631797684506,
+    "t": 115.83359502081989,
+    "r": 372.01020317222265,
+    "b": 385.6126143058115,
+    "w": 353.9825713745381,
+    "h": 269.77901928499165
+   },
+   "zoneBottom": 403.65625,
+   "navCurrent": [
+    "story"
+   ],
+   "canvas": {
+    "w": 390,
+    "h": 844
+   },
+   "scrollY": 7235
+  },
+  "houses": {
+   "idx": 4,
+   "scale": 0.966,
+   "visible": true,
+   "points": 176,
+   "rect": {
+    "l": 20,
+    "t": 101.515625,
+    "w": 350,
+    "h": 337.59375,
+    "b": 439.109375,
+    "r": 370
+   },
+   "bbox": {
+    "l": 25.537171716076347,
+    "t": 191.48237998490188,
+    "r": 364.4737388329535,
+    "b": 308.3096041652471,
+    "w": 338.93656711687714,
+    "h": 116.82722418034521
+   },
+   "zoneBottom": 403.109375,
+   "navCurrent": [
+    "houses"
+   ],
+   "canvas": {
+    "w": 390,
+    "h": 844
+   },
+   "scrollY": 10655
+  },
+  "press": {
+   "idx": 5,
+   "scale": 1,
+   "visible": true,
+   "points": 152,
+   "rect": {
+    "l": 20,
+    "t": 101.59375,
+    "w": 350,
+    "h": 337.59375,
+    "b": 439.1875,
+    "r": 370
+   },
+   "bbox": {
+    "l": 31.379072053979897,
+    "t": 206.22108855853713,
+    "r": 358.65533680110264,
+    "b": 293.84456870576065,
+    "w": 327.27626474712275,
+    "h": 87.62348014722352
+   },
+   "zoneBottom": 403.1875,
+   "navCurrent": [
+    "press"
+   ],
+   "canvas": {
+    "w": 390,
+    "h": 844
+   },
+   "scrollY": 12599
+  },
+  "visit": {
+   "idx": 6,
+   "scale": 0.919,
+   "visible": true,
+   "points": 144,
+   "rect": {
+    "l": 20,
+    "t": 101.78125,
+    "w": 350,
+    "h": 337.59375,
+    "b": 439.375,
+    "r": 370
+   },
+   "bbox": {
+    "l": 29.563417413881627,
+    "t": 186.93894692626972,
+    "r": 360.0743637561504,
+    "b": 314.1219487466741,
+    "w": 330.51094634226877,
+    "h": 127.18300182040437
+   },
+   "zoneBottom": 403.375,
+   "navCurrent": [
+    "visit"
+   ],
+   "canvas": {
+    "w": 390,
+    "h": 844
+   },
+   "scrollY": 14295
+  }
+ },
+ "widths": {
+  "1280": {
+   "scrollWidth": 1280,
+   "innerWidth": 1280,
+   "bad": []
+  },
+  "1024": {
+   "scrollWidth": 1024,
+   "innerWidth": 1024,
+   "bad": []
+  },
+  "980": {
+   "scrollWidth": 980,
+   "innerWidth": 980,
+   "bad": []
+  },
+  "768": {
+   "scrollWidth": 768,
+   "innerWidth": 768,
+   "bad": []
+  },
+  "600": {
+   "scrollWidth": 600,
+   "innerWidth": 600,
+   "bad": []
+  },
+  "390": {
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "bad": []
+  },
+  "320": {
+   "scrollWidth": 320,
+   "innerWidth": 320,
+   "bad": []
+  }
+ },
+ "mobile_log": {
+  "console": [
+   "warning: THREE.WebGLRenderer: KHR_parallel_shader_compile extension not supported.",
+   "warning: [.WebGL-0x2c5402824200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+   "warning: [.WebGL-0x2c5402824200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+   "warning: [.WebGL-0x2c5402824200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+   "warning: [.WebGL-0x2c5402824200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+  ],
+  "pageerrors": [],
+  "failed": [],
+  "responses": []
+ },
+ "desktop_log": {
+  "console": [
+   "warning: THREE.WebGLRenderer: KHR_parallel_shader_compile extension not supported.",
+   "warning: [.WebGL-0x440c01a58000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+   "warning: [.WebGL-0x440c01a58000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+   "warning: [.WebGL-0x440c01a58000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+   "warning: [.WebGL-0x440c01a58000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+  ],
+  "pageerrors": [],
+  "failed": [],
+  "responses": []
+ },
+ "summary": {
+  "total": 135,
+  "failed": 0,
+  "failures": []
+ }
+}

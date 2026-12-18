@@ -1,0 +1,590 @@
+{
+ "url": "http://127.0.0.1:4173/",
+ "cases": {
+  "midnight": {
+   "clock": "00:30",
+   "hour": 0.5,
+   "night": 1,
+   "open": {
+    "grind": false,
+    "seed": false,
+    "radicle": false
+   },
+   "rig": {
+    "bg": "#261f1a",
+    "key": 0.402,
+    "dust": 0.223,
+    "exposure": 0.93
+   },
+   "envInt": 0.25,
+   "dom": {
+    "clock": "00:30",
+    "bar": "Closed — opens 7:00",
+    "pill": "Closed",
+    "houses": [
+     "Closed · opens 7:00",
+     "Closed · opens 7:00",
+     "Closed · opens 7:00",
+     "Closed · opens 7:00"
+    ],
+    "pillOpen": false
+   },
+   "errors": [],
+   "caption": "00:30 Colombo - all closed, night rig",
+   "steam": {
+    "hero": {
+     "sprites": 15,
+     "visible": 0,
+     "mean": 0
+    },
+    "story": {
+     "sprites": 16,
+     "visible": 0,
+     "mean": 0
+    },
+    "houses": {
+     "sprites": 27,
+     "visible": 0,
+     "mean": 0
+    }
+   },
+   "glow": [
+    {
+     "intensity": 0,
+     "visible": false
+    },
+    {
+     "intensity": 0,
+     "visible": false
+    },
+    {
+     "intensity": 0,
+     "visible": false
+    }
+   ],
+   "pieces": {
+    "hero": {
+     "name": "grind-table-0",
+     "rootVisible": true,
+     "steam": {
+      "sprites": 15,
+      "visible": 0,
+      "mean": 0
+     },
+     "glow": []
+    },
+    "story": {
+     "name": "grind-table-3",
+     "rootVisible": true,
+     "steam": {
+      "sprites": 16,
+      "visible": 0,
+      "mean": 0
+     },
+     "glow": []
+    },
+    "houses": {
+     "name": "grind-table-4",
+     "rootVisible": true,
+     "steam": {
+      "sprites": 27,
+      "visible": 0,
+      "mean": 0
+     },
+     "glow": [
+      {
+       "intensity": 0,
+       "visible": false
+      },
+      {
+       "intensity": 0,
+       "visible": false
+      },
+      {
+       "intensity": 0,
+       "visible": false
+      }
+     ]
+    }
+   },
+   "checks": {
+    "open state matches clock": true,
+    "hero cup steam follows Grind": true,
+    "V60 steam follows Grind": true,
+    "house cups steam only while open": true,
+    "warm night lights only on open houses": true,
+    "status text agrees with state": true
+   },
+   "ok": true
+  },
+  "dawn": {
+   "clock": "06:45",
+   "hour": 6.75,
+   "night": 0.288,
+   "open": {
+    "grind": false,
+    "seed": false,
+    "radicle": false
+   },
+   "rig": {
+    "bg": "#caa27f",
+    "key": 1.297,
+    "dust": 0.49,
+    "exposure": 1.004
+   },
+   "envInt": 0.43,
+   "dom": {
+    "clock": "06:45",
+    "bar": "Closed — opens 7:00",
+    "pill": "Closed",
+    "houses": [
+     "Closed · opens 7:00",
+     "Closed · opens 7:00",
+     "Closed · opens 7:00",
+     "Closed · opens 7:00"
+    ],
+    "pillOpen": false
+   },
+   "errors": [],
+   "caption": "06:45 Colombo - dawn light, still closed",
+   "steam": {
+    "hero": {
+     "sprites": 15,
+     "visible": 0,
+     "mean": 0
+    },
+    "story": {
+     "sprites": 16,
+     "visible": 0,
+     "mean": 0
+    },
+    "houses": {
+     "sprites": 27,
+     "visible": 0,
+     "mean": 0
+    }
+   },
+   "glow": [
+    {
+     "intensity": 0,
+     "visible": false
+    },
+    {
+     "intensity": 0,
+     "visible": false
+    },
+    {
+     "intensity": 0,
+     "visible": false
+    }
+   ],
+   "pieces": {
+    "hero": {
+     "name": "grind-table-0",
+     "rootVisible": true,
+     "steam": {
+      "sprites": 15,
+      "visible": 0,
+      "mean": 0
+     },
+     "glow": []
+    },
+    "story": {
+     "name": "grind-table-3",
+     "rootVisible": true,
+     "steam": {
+      "sprites": 16,
+      "visible": 0,
+      "mean": 0
+     },
+     "glow": []
+    },
+    "houses": {
+     "name": "grind-table-4",
+     "rootVisible": true,
+     "steam": {
+      "sprites": 27,
+      "visible": 0,
+      "mean": 0
+     },
+     "glow": [
+      {
+       "intensity": 0,
+       "visible": false
+      },
+      {
+       "intensity": 0,
+       "visible": false
+      },
+      {
+       "intensity": 0,
+       "visible": false
+      }
+     ]
+    }
+   },
+   "checks": {
+    "open state matches clock": true,
+    "hero cup steam follows Grind": true,
+    "V60 steam follows Grind": true,
+    "house cups steam only while open": true,
+    "warm night lights only on open houses": true,
+    "status text agrees with state": true
+   },
+   "ok": true
+  },
+  "morning": {
+   "clock": "07:30",
+   "hour": 7.5,
+   "night": 0.192,
+   "open": {
+    "grind": true,
+    "seed": true,
+    "radicle": true
+   },
+   "rig": {
+    "bg": "#d4b596",
+    "key": 1.438,
+    "dust": 0.52,
+    "exposure": 1.016
+   },
+   "envInt": 0.46,
+   "dom": {
+    "clock": "07:30",
+    "bar": "Open now — until 22:00",
+    "pill": "Open now",
+    "houses": [
+     "Open now · until 22:00",
+     "Open now · until 17:30",
+     "Open now · until 18:00",
+     "Open now · until 22:00"
+    ],
+    "pillOpen": true
+   },
+   "errors": [],
+   "caption": "07:30 Colombo - all three open",
+   "steam": {
+    "hero": {
+     "sprites": 15,
+     "visible": 15,
+     "mean": 0.272
+    },
+    "story": {
+     "sprites": 16,
+     "visible": 16,
+     "mean": 0.271
+    },
+    "houses": {
+     "sprites": 27,
+     "visible": 27,
+     "mean": 0.257
+    }
+   },
+   "glow": [
+    {
+     "intensity": 0.365,
+     "visible": true
+    },
+    {
+     "intensity": 0.365,
+     "visible": true
+    },
+    {
+     "intensity": 0.365,
+     "visible": true
+    }
+   ],
+   "pieces": {
+    "hero": {
+     "name": "grind-table-0",
+     "rootVisible": true,
+     "steam": {
+      "sprites": 15,
+      "visible": 15,
+      "mean": 0.272
+     },
+     "glow": []
+    },
+    "story": {
+     "name": "grind-table-3",
+     "rootVisible": true,
+     "steam": {
+      "sprites": 16,
+      "visible": 16,
+      "mean": 0.271
+     },
+     "glow": []
+    },
+    "houses": {
+     "name": "grind-table-4",
+     "rootVisible": true,
+     "steam": {
+      "sprites": 27,
+      "visible": 27,
+      "mean": 0.257
+     },
+     "glow": [
+      {
+       "intensity": 0.365,
+       "visible": true
+      },
+      {
+       "intensity": 0.365,
+       "visible": true
+      },
+      {
+       "intensity": 0.365,
+       "visible": true
+      }
+     ]
+    }
+   },
+   "checks": {
+    "open state matches clock": true,
+    "hero cup steam follows Grind": true,
+    "V60 steam follows Grind": true,
+    "house cups steam only while open": true,
+    "warm night lights only on open houses": true,
+    "status text agrees with state": true
+   },
+   "ok": true
+  },
+  "golden": {
+   "clock": "17:45",
+   "hour": 17.75,
+   "night": 0.172,
+   "open": {
+    "grind": true,
+    "seed": false,
+    "radicle": true
+   },
+   "rig": {
+    "bg": "#d7aa81",
+    "key": 1.3849999999999998,
+    "dust": 0.6476666666666666,
+    "exposure": 0.9986666666666666
+   },
+   "envInt": 0.5,
+   "dom": {
+    "clock": "17:45",
+    "bar": "Open now — until 22:00",
+    "pill": "Open now",
+    "houses": [
+     "Open now · until 22:00",
+     "Closed · opens 7:00",
+     "Open now · until 18:00",
+     "Open now · until 22:00"
+    ],
+    "pillOpen": true
+   },
+   "errors": [],
+   "caption": "17:45 Colombo - golden hour, Grind + Radicle open",
+   "steam": {
+    "hero": {
+     "sprites": 15,
+     "visible": 15,
+     "mean": 0.273
+    },
+    "story": {
+     "sprites": 16,
+     "visible": 16,
+     "mean": 0.268
+    },
+    "houses": {
+     "sprites": 27,
+     "visible": 18,
+     "mean": 0.289
+    }
+   },
+   "glow": [
+    {
+     "intensity": 0.327,
+     "visible": true
+    },
+    {
+     "intensity": 0,
+     "visible": false
+    },
+    {
+     "intensity": 0.327,
+     "visible": true
+    }
+   ],
+   "pieces": {
+    "hero": {
+     "name": "grind-table-0",
+     "rootVisible": true,
+     "steam": {
+      "sprites": 15,
+      "visible": 15,
+      "mean": 0.273
+     },
+     "glow": []
+    },
+    "story": {
+     "name": "grind-table-3",
+     "rootVisible": true,
+     "steam": {
+      "sprites": 16,
+      "visible": 16,
+      "mean": 0.268
+     },
+     "glow": []
+    },
+    "houses": {
+     "name": "grind-table-4",
+     "rootVisible": true,
+     "steam": {
+      "sprites": 27,
+      "visible": 18,
+      "mean": 0.289
+     },
+     "glow": [
+      {
+       "intensity": 0.327,
+       "visible": true
+      },
+      {
+       "intensity": 0,
+       "visible": false
+      },
+      {
+       "intensity": 0.327,
+       "visible": true
+      }
+     ]
+    }
+   },
+   "checks": {
+    "open state matches clock": true,
+    "hero cup steam follows Grind": true,
+    "V60 steam follows Grind": true,
+    "house cups steam only while open": true,
+    "warm night lights only on open houses": true,
+    "status text agrees with state": true
+   },
+   "ok": true
+  },
+  "dusk": {
+   "clock": "19:30",
+   "hour": 19.5,
+   "night": 0.843,
+   "open": {
+    "grind": true,
+    "seed": false,
+    "radicle": false
+   },
+   "rig": {
+    "bg": "#6a5042",
+    "key": 0.8978260869565216,
+    "dust": 0.5486956521739129,
+    "exposure": 0.9560869565217391
+   },
+   "envInt": 0.39,
+   "dom": {
+    "clock": "19:30",
+    "bar": "Open now — until 22:00",
+    "pill": "Open now",
+    "houses": [
+     "Open now · until 22:00",
+     "Closed · opens 7:00",
+     "Closed · opens 7:00",
+     "Open now · until 22:00"
+    ],
+    "pillOpen": true
+   },
+   "errors": [],
+   "caption": "19:30 Colombo - only Grind open, night light",
+   "steam": {
+    "hero": {
+     "sprites": 15,
+     "visible": 15,
+     "mean": 0.273
+    },
+    "story": {
+     "sprites": 16,
+     "visible": 16,
+     "mean": 0.268
+    },
+    "houses": {
+     "sprites": 27,
+     "visible": 9,
+     "mean": 0.319
+    }
+   },
+   "glow": [
+    {
+     "intensity": 1.603,
+     "visible": true
+    },
+    {
+     "intensity": 0,
+     "visible": false
+    },
+    {
+     "intensity": 0,
+     "visible": false
+    }
+   ],
+   "pieces": {
+    "hero": {
+     "name": "grind-table-0",
+     "rootVisible": true,
+     "steam": {
+      "sprites": 15,
+      "visible": 15,
+      "mean": 0.273
+     },
+     "glow": []
+    },
+    "story": {
+     "name": "grind-table-3",
+     "rootVisible": true,
+     "steam": {
+      "sprites": 16,
+      "visible": 16,
+      "mean": 0.268
+     },
+     "glow": []
+    },
+    "houses": {
+     "name": "grind-table-4",
+     "rootVisible": true,
+     "steam": {
+      "sprites": 27,
+      "visible": 9,
+      "mean": 0.319
+     },
+     "glow": [
+      {
+       "intensity": 1.603,
+       "visible": true
+      },
+      {
+       "intensity": 0,
+       "visible": false
+      },
+      {
+       "intensity": 0,
+       "visible": false
+      }
+     ]
+    }
+   },
+   "checks": {
+    "open state matches clock": true,
+    "hero cup steam follows Grind": true,
+    "V60 steam follows Grind": true,
+    "house cups steam only while open": true,
+    "warm night lights only on open houses": true,
+    "status text agrees with state": true
+   },
+   "ok": true
+  }
+ },
+ "summary": {
+  "cases": 5,
+  "failed": 0,
+  "full_run": true
+ }
+}
